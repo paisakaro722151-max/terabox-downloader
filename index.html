@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terabox Video Player & Downloader</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Terabox Video Player & Downloader</h1>
+</header>
+
+<main class="container">
+
+  <div class="card">
+
+    <div class="input-group">
+      <input id="teralink" type="text"
+      placeholder="Paste Terabox video link here...">
+      <button id="processBtn">▶ Play & Get Download Link</button>
+    </div>
+
+    <div id="loader" class="hidden">
+      ⏳ Processing video... Please wait
+    </div>
+
+    <div id="playerBox" class="hidden">
+      <iframe id="videoFrame"></iframe>
+
+      <div id="downloadButtons">
+        <!-- Buttons will be injected here by JS -->
+      </div>
+    </div>
+
+    <p class="note">
+      ✔ Paste a valid Terabox link  
+      ✔ Click Play & Download  
+      ✔ Video will play below  
+      ✔ Choose quality to download  
+    </p>
+
+  </div>
+
+</main>
+
+<footer>
+© 2026 Terabox Player • This site does not host any files.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
